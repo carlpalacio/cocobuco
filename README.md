@@ -36,4 +36,4 @@ It makes `-800`, `-1600` and `-2400` sizes. Untouched sources live in `assets/ph
 | `help-bg.jpg` | Help block | Sailboat, Nov 1 post |
 
 ## Open TODOs
-- Real domain: replace `https://cocobuco.ph/` in the `<head>` of `index.html` (canonical + Open Graph).
+- Live at https://cocobuco.onsiteph.com (GitHub Pages, repo carlpalacio/cocobuco). Push to `main` to update.
