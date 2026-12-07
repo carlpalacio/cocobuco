@@ -1,0 +1,5 @@
+.claude/
+assets/photos/originals/
+.DS_Store
+__pycache__/
+_shot.html

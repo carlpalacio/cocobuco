@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocobuco | Fresh Organic Coconut Water from Bay, Laguna</title>
+  <meta name="description" content="Cocobuco is 100% fresh organic coconut water, harvested by hand and locally grown in Bay, Laguna, Philippines. Served in the whole coconut. Drink more truth.">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <!-- TODO: replace https://cocobuco.ph with the real domain once the site is live (Open Graph needs absolute URLs). -->
+  <link rel="canonical" href="https://cocobuco.ph/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cocobuco">
+  <meta property="og:title" content="Cocobuco | Fresh Organic Coconut Water from Bay, Laguna">
+  <meta property="og:description" content="Straight from the source. Harvested by hand in Bay, Laguna. Drink more truth.">
+  <meta property="og:url" content="https://cocobuco.ph/">
+  <meta property="og:image" content="https://cocobuco.ph/assets/photos/hero-husk.jpg">
+  <meta property="og:image:alt" content="The Cocobuco logo engraved on a coconut husk">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/brand/icon-coconut.png">
+  <link rel="apple-touch-icon" href="assets/brand/icon-coconut.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@600;700&display=swap">
+
+  <link rel="preload" as="image"
+        imagesrcset="assets/photos/hero-husk-800.jpg 800w, assets/photos/hero-husk-1600.jpg 1600w, assets/photos/hero-husk-2400.jpg 2400w"
+        imagesizes="(orientation: portrait) 135vh, 100vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="css/styles.css?v=10">
+
+  <script>
+    // Runs before any image loads. Marks JS as on (for scroll animations) and
+    // handles missing photos/logos: WebP missing -> fall back to the .jpg/.png;
+    // that missing too -> show the labeled placeholder block.
+    document.documentElement.classList.add('js');
+    document.addEventListener('error', function (e) {
+      var img = e.target;
+      if (!img || img.tagName !== 'IMG') return;
+      var pic = img.parentNode;
+      if (pic && pic.tagName === 'PICTURE' && pic.querySelector('source')) {
+        pic.querySelectorAll('source').forEach(function (s) { s.remove(); });
+        var src = img.getAttribute('src');
+        img.removeAttribute('src');
+        img.setAttribute('src', src);
+        return;
+      }
+      var box = img.closest('.media, .logo');
+      if (box) box.classList.add('is-missing');
+    }, true);
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ 1. NAV ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="logo logo--nav" href="#top" aria-label="Cocobuco, back to top">
+        <img class="logo__img logo__img--light" src="assets/brand/logo-white.png" alt="Cocobuco">
+        <img class="logo__img logo__img--dark" src="assets/brand/logo-green.png" alt="" aria-hidden="true">
+        <span class="logo__text" aria-hidden="true">cocobuco</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Main">
+        <a href="#story">Our Story</a>
+        <a href="#how">How It's Made</a>
+        <a href="#events">Events</a>
+        <a href="#gifting">Gifting</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="nav__cta" href="https://www.instagram.com/cocobucoph/" target="_blank" rel="noopener">DM to order</a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
+        <span class="nav__toggle-label">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile full-screen menu -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden data-menu>
+    <button class="menu__close" type="button" data-menu-close>Close</button>
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="#story">Our Story</a>
+      <a href="#how">How It's Made</a>
+      <a href="#events">Events</a>
+      <a href="#gifting">Gifting</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="menu__cta" href="https://www.instagram.com/cocobucoph/" target="_blank" rel="noopener">DM to order on Instagram ↗</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ 2. HERO ============ -->
+    <section class="hero" aria-label="Cocobuco">
+      <div class="hero__media" data-parallax>
+        <figure class="media media--hero" data-label="HERO: engraved coconut husk (hero-husk.jpg)">
+          <picture>
+            <img src="assets/photos/hero-husk.jpg"
+                 srcset="assets/photos/hero-husk-800.jpg 800w, assets/photos/hero-husk-1600.jpg 1600w, assets/photos/hero-husk-2400.jpg 2400w"
+                 sizes="(orientation: portrait) 135vh, 100vw"
+                 alt="The cocobuco logo laser-engraved into the husk of a fresh coconut, resting on ice"
+                 width="2400" height="1360" fetchpriority="high" decoding="async">
+          </picture>
+        </figure>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <h1 class="visually-hidden">Cocobuco. 100% fresh organic coconut water from Bay, Laguna.</h1>
+      <div class="hero__center">
+        <p class="hero__line">100% fresh organic coconut water.</p>
+      </div>
+
+      <span class="corner corner--tl">Bay, Laguna · PH</span>
+      <span class="corner corner--tr">100% Organic</span>
+      <span class="corner corner--bl">Drink more truth</span>
+      <a class="corner corner--br" href="#band">Scroll ↓</a>
+    </section>
+
+    <!-- ============ 3. THE BAND ============ -->
+    <section class="band" id="band" aria-label="Explore Cocobuco">
+      <div class="band__grid">
+        <a class="card reveal" href="#story" style="--i:0">
+          <figure class="media" style="--ar:4/5" data-label="CARD: engraved coconut (card-coconut.jpg)">
+            <picture>
+              <img src="assets/photos/card-coconut.jpg"
+                 srcset="assets/photos/card-coconut-800.jpg 800w, assets/photos/card-coconut-1600.jpg 1600w, assets/photos/card-coconut-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 30vw, 85vw" alt="A laser-engraved Cocobuco coconut with a straw" width="4096" height="2304" style="object-position:70% 50%" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <span class="card__label"><span class="card__arrow" aria-hidden="true">▶</span> The Coconut</span>
+        </a>
+        <a class="card reveal" href="#how" style="--i:1">
+          <figure class="media" style="--ar:4/5" data-label="CARD: palm grove (card-harvest.jpg)">
+            <picture>
+              <img src="assets/photos/card-harvest.jpg"
+                 srcset="assets/photos/card-harvest-800.jpg 800w, assets/photos/card-harvest-1600.jpg 1600w, assets/photos/card-harvest-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 30vw, 85vw" alt="A coconut grove with a small nipa hut, black and white" width="800" height="990" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <span class="card__label"><span class="card__arrow" aria-hidden="true">▶</span> Harvested by Hand</span>
+        </a>
+        <a class="card reveal" href="#gifting" style="--i:2">
+          <figure class="media" style="--ar:4/5" data-label="CARD: kraft gift box with red ribbon (card-giftbox.jpg)">
+            <picture>
+              <img src="assets/photos/card-giftbox.jpg"
+                 srcset="assets/photos/card-giftbox-800.jpg 800w, assets/photos/card-giftbox-1600.jpg 1600w, assets/photos/card-giftbox-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 30vw, 85vw" alt="Hands tying a red ribbon on a Cocobuco kraft gift box" width="770" height="1379" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <span class="card__label"><span class="card__arrow" aria-hidden="true">▶</span> Gift Boxes</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ 4. MANIFESTO ============ -->
+    <section class="manifesto" id="story" aria-labelledby="story-title">
+      <p class="lead-in reveal">Get to know</p>
+      <h2 class="statement reveal" id="story-title">
+        Cocobuco is fresh coconut water,
+        <em class="hl">harvested by hand in Bay,&nbsp;Laguna,</em>
+        and served the way nature made it.
+      </h2>
+      <figure class="media manifesto__photo reveal" style="--ar:4/5" data-label="Coconut in hand by the sea (manifesto-coconut.jpg)">
+        <picture>
+          <img src="assets/photos/manifesto-coconut.jpg"
+                 srcset="assets/photos/manifesto-coconut-800.jpg 800w, assets/photos/manifesto-coconut-1600.jpg 1600w, assets/photos/manifesto-coconut-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 320px, 60vw" alt="A Cocobuco coconut with a straw, held on a boat by the sea" width="2048" height="1152" style="object-position:63% 50%" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </section>
+
+    <!-- ============ 5. HOW IT'S MADE ============ -->
+    <section class="how" id="how" aria-labelledby="how-title">
+      <header class="section-head reveal">
+        <p class="lead-in">From the tree</p>
+        <h2 class="title" id="how-title">to you.</h2>
+      </header>
+      <ol class="how__grid">
+        <li class="step reveal" style="--i:0">
+          <figure class="media is-bw" style="--ar:3/4" data-label="01: palm grove / hand harvest, B&amp;W (how-01-harvest.jpg)">
+            <picture>
+              <img src="assets/photos/how-01-harvest.jpg"
+                 srcset="assets/photos/how-01-harvest-800.jpg 800w, assets/photos/how-01-harvest-1600.jpg 1600w, assets/photos/how-01-harvest-2400.jpg 2400w"
+                 sizes="(min-width: 960px) 23vw, (min-width: 600px) 45vw, 90vw" alt="Coconut palms around a small hut, black and white" width="680" height="1120" loading="lazy" decoding="async">
+            </picture>
+            <span class="step__num" aria-hidden="true">01</span>
+          </figure>
+          <span class="visually-hidden">Step 01</span>
+          <h3 class="step__title">Harvested by hand</h3>
+          <p class="step__text">Our coconuts are picked by hand from local trees in Bay, Laguna.</p>
+        </li>
+        <li class="step reveal" style="--i:1">
+          <figure class="media is-bw" style="--ar:3/4" data-label="02: palms (how-02-fresh.jpg)">
+            <picture>
+              <img src="assets/photos/how-02-fresh.jpg"
+                 srcset="assets/photos/how-02-fresh-800.jpg 800w, assets/photos/how-02-fresh-1600.jpg 1600w, assets/photos/how-02-fresh-2400.jpg 2400w"
+                 sizes="(min-width: 960px) 23vw, (min-width: 600px) 45vw, 90vw" alt="Tall coconut palms in the grove, black and white" width="700" height="990" loading="lazy" decoding="async">
+            </picture>
+            <span class="step__num" aria-hidden="true">02</span>
+          </figure>
+          <span class="visually-hidden">Step 02</span>
+          <h3 class="step__title">Freshly harvested</h3>
+          <p class="step__text">Straight from the source. Sweet, organic and 100% natural.</p>
+        </li>
+        <li class="step reveal" style="--i:2">
+          <figure class="media is-bw" style="--ar:3/4" data-label="03: coconuts kept chilled, B&amp;W (how-03-fridge.jpg)">
+            <picture>
+              <img src="assets/photos/how-03-fridge.jpg"
+                 srcset="assets/photos/how-03-fridge-800.jpg 800w, assets/photos/how-03-fridge-1600.jpg 1600w, assets/photos/how-03-fridge-2400.jpg 2400w"
+                 sizes="(min-width: 960px) 23vw, (min-width: 600px) 45vw, 90vw" alt="Laser-engraved Cocobuco coconuts kept cold on ice" width="4096" height="2304" loading="lazy" decoding="async">
+            </picture>
+            <span class="step__num" aria-hidden="true">03</span>
+          </figure>
+          <span class="visually-hidden">Step 03</span>
+          <h3 class="step__title">Kept cold</h3>
+          <p class="step__text">Kept refrigerated so it stays fresh until it reaches you.</p>
+        </li>
+        <li class="step reveal" style="--i:3">
+          <figure class="media is-bw" style="--ar:3/4" data-label="04: engraved coconut with straw, B&amp;W (how-04-ready.jpg)">
+            <picture>
+              <img src="assets/photos/how-04-ready.jpg"
+                 srcset="assets/photos/how-04-ready-800.jpg 800w, assets/photos/how-04-ready-1600.jpg 1600w, assets/photos/how-04-ready-2400.jpg 2400w"
+                 sizes="(min-width: 960px) 23vw, (min-width: 600px) 45vw, 90vw" alt="Two people holding engraved Cocobuco coconuts with straws" width="4096" height="2304" style="object-position:30% 60%" loading="lazy" decoding="async">
+            </picture>
+            <span class="step__num" aria-hidden="true">04</span>
+          </figure>
+          <span class="visually-hidden">Step 04</span>
+          <h3 class="step__title">Ready to drink</h3>
+          <p class="step__text">Served in the whole engraved coconut with a straw, or in our Coconut Water packaging.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ 6. WHY COCOBUCO ============ -->
+    <section class="why" id="why" aria-labelledby="why-title">
+      <h2 class="label why__label reveal" id="why-title">Why Cocobuco</h2>
+      <ul class="why__facts">
+        <li class="reveal" style="--i:0">100% Natural</li>
+        <li class="reveal" style="--i:1">Organic</li>
+        <li class="reveal" style="--i:2">Sweet</li>
+        <li class="reveal" style="--i:3">100% Local</li>
+        <li class="reveal" style="--i:4">Ready-to-drink</li>
+      </ul>
+      <p class="why__care reveal">Keep it refrigerated and enjoy within 24 hours of opening.</p>
+    </section>
+
+    <!-- ============ 7. EVENTS & POP-UPS ============ -->
+    <section class="events" id="events" aria-labelledby="events-title">
+      <header class="section-head section-head--split reveal">
+        <div>
+          <p class="lead-in">Come say hi</p>
+          <h2 class="title" id="events-title">Events &amp; pop-ups</h2>
+        </div>
+        <p class="body-text">Find us at beach events, café collaborations and pop-ups. To book Cocobuco for your own event, <a class="text-link" href="https://www.instagram.com/cocobucoph/" target="_blank" rel="noopener">send us a message</a>.</p>
+      </header>
+      <div class="events__grid">
+        <figure class="media ev ev--a reveal" style="--i:0" data-label="EVENT (event-01.jpg)">
+          <picture>
+            <img src="assets/photos/event-01.jpg"
+                 srcset="assets/photos/event-01-800.jpg 800w, assets/photos/event-01-1600.jpg 1600w, assets/photos/event-01-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 50vw, 100vw" alt="Cocobuco coconuts set out on tables at a café collaboration" width="1600" height="2133" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure class="media ev ev--b reveal" style="--i:1" data-label="EVENT: café collab (event-02.jpg)">
+          <picture>
+            <img src="assets/photos/event-02.jpg"
+                 srcset="assets/photos/event-02-800.jpg 800w, assets/photos/event-02-1600.jpg 1600w, assets/photos/event-02-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 25vw, 50vw" alt="Preparing drinks with Cocobuco coconuts at a café event" width="1600" height="2133" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure class="media ev ev--c reveal" style="--i:2" data-label="EVENT: pop-up booth (event-03.jpg)">
+          <picture>
+            <img src="assets/photos/event-03.jpg"
+                 srcset="assets/photos/event-03-800.jpg 800w, assets/photos/event-03-1600.jpg 1600w, assets/photos/event-03-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 25vw, 50vw" alt="A guest at the Cocobuco pop-up display" width="1600" height="2133" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure class="media ev ev--d reveal" style="--i:3" data-label="EVENT: guests with coconuts (event-04.jpg)">
+          <picture>
+            <img src="assets/photos/event-04.jpg"
+                 srcset="assets/photos/event-04-800.jpg 800w, assets/photos/event-04-1600.jpg 1600w, assets/photos/event-04-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 25vw, 50vw" alt="A drink being made in a Cocobuco coconut" width="1600" height="2133" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure class="media ev ev--e reveal" style="--i:4" data-label="EVENT: coconuts lined up (event-05.jpg)">
+          <picture>
+            <img src="assets/photos/event-05.jpg"
+                 srcset="assets/photos/event-05-800.jpg 800w, assets/photos/event-05-1600.jpg 1600w, assets/photos/event-05-2400.jpg 2400w"
+                 sizes="(min-width: 760px) 25vw, 50vw" alt="A group with Cocobuco coconuts at an event" width="1600" height="2133" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 8. GIFTING ============ -->
+    <section class="gifting" id="gifting" aria-labelledby="gifting-title">
+      <div class="gifting__inner">
+        <div class="gifting__text reveal">
+          <p class="lead-in">For the holidays</p>
+          <h2 class="title" id="gifting-title">Gift boxes</h2>
+          <p class="body-text">Fresh coconut water in our kraft gift boxes, finished with a red ribbon. An easy, thoughtful gift for family, friends and colleagues.</p>
+          <a class="btn" href="https://www.instagram.com/cocobucoph/" target="_blank" rel="noopener">DM to order</a>
+        </div>
+        <div class="gifting__photos">
+          <figure class="media g g--a reveal" style="--i:0" data-label="GIFT: kraft box with red ribbon (gift-01.jpg)">
+            <picture>
+              <img src="assets/photos/gift-01.jpg"
+                 srcset="assets/photos/gift-01-800.jpg 800w, assets/photos/gift-01-1600.jpg 1600w, assets/photos/gift-01-2400.jpg 2400w"
+                 sizes="(min-width: 960px) 34vw, 90vw" alt="Cocobuco kraft gift boxes tied with red ribbons" width="770" height="1379" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure class="media g g--b reveal" style="--i:1" data-label="GIFT: bow close-up (gift-02.jpg)">
+            <picture>
+              <img src="assets/photos/gift-02.jpg"
+                 srcset="assets/photos/gift-02-800.jpg 800w, assets/photos/gift-02-1600.jpg 1600w, assets/photos/gift-02-2400.jpg 2400w"
+                 sizes="(min-width: 960px) 20vw, 45vw" alt="Close-up of a red bow and gift tag on a Cocobuco box" width="770" height="1379" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. HELP BLOCK ============ -->
+    <section class="help" id="contact" aria-labelledby="help-title">
+      <figure class="media media--fill" data-label="HELP: wide coconut / event photo (help-bg.jpg)">
+        <picture>
+          <img src="assets/photos/help-bg.jpg"
+                 srcset="assets/photos/help-bg-800.jpg 800w, assets/photos/help-bg-1600.jpg 1600w, assets/photos/help-bg-2400.jpg 2400w"
+                 sizes="100vw" alt="" width="1600" height="2133" style="object-position:50% 28%" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <div class="help__scrim" aria-hidden="true"></div>
+      <div class="help__content reveal">
+        <h2 class="help__title" id="help-title">Planning an event or sending a gift?</h2>
+        <p class="help__sub">We're happy to help.</p>
+        <div class="help__buttons">
+          <a class="btn btn--light" href="https://www.instagram.com/cocobucoph/" target="_blank" rel="noopener">Message us on Instagram</a>
+          <a class="btn btn--ghost" href="mailto:cocobucoph@gmail.com">Email us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 10. FOOTER ============ -->
+  <footer class="footer">
+    <a class="logo logo--footer" href="#top" aria-label="Cocobuco, back to top">
+      <img src="assets/brand/logo-white.png" alt="Cocobuco" loading="lazy">
+      <span class="logo__text" aria-hidden="true">cocobuco</span>
+    </a>
+    <p class="footer__tagline">Drink more truth.</p>
+    <ul class="footer__links">
+      <li><a href="mailto:cocobucoph@gmail.com">cocobucoph@gmail.com</a></li>
+      <li><a href="https://www.instagram.com/cocobucoph/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/share/17wBqZfZqm/" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+    <div class="footer__bottom">
+      <span>Locally grown in Bay, Laguna</span>
+      <span>© <span data-year>2026</span> Cocobuco</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=10" defer></script>
+</body>
+</html>
